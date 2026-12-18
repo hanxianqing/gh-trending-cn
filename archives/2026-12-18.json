@@ -1,0 +1,1047 @@
+{
+ "fetched_date": "2026-12-18",
+ "lists": {
+  "daily": [
+   {
+    "repo": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 11098,
+    "forks": 1328,
+    "stars_today": 1238
+   },
+   {
+    "repo": "mattpocock/skills",
+    "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+    "lang": "Shell",
+    "stars": 350705,
+    "forks": 29736,
+    "stars_today": 1341
+   },
+   {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 72342,
+    "forks": 7094,
+    "stars_today": 1270
+   },
+   {
+    "repo": "google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "stars": 5874,
+    "forks": 637,
+    "stars_today": 242
+   },
+   {
+    "repo": "danieldaeschle/rusty-teams",
+    "desc": "A fast, native Microsoft Teams chat client.",
+    "lang": "Rust",
+    "stars": 3016,
+    "forks": 322,
+    "stars_today": 669
+   },
+   {
+    "repo": "gofiber/fiber",
+    "desc": "⚡️ Express inspired web framework written in Go",
+    "lang": "Go",
+    "stars": 40931,
+    "forks": 2249,
+    "stars_today": 388
+   },
+   {
+    "repo": "commaai/openpilot",
+    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "lang": "Python",
+    "stars": 65214,
+    "forks": 11570,
+    "stars_today": 264
+   },
+   {
+    "repo": "aquasecurity/trivy",
+    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "lang": "Go",
+    "stars": 40770,
+    "forks": 1078,
+    "stars_today": 366
+   },
+   {
+    "repo": "Zaneris/passenger",
+    "desc": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+    "lang": "C#",
+    "stars": 2133,
+    "forks": 150,
+    "stars_today": 388
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 19014,
+    "forks": 3230,
+    "stars_today": 1432
+   },
+   {
+    "repo": "obra/superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 339704,
+    "forks": 30252,
+    "stars_today": 576
+   }
+  ],
+  "weekly": [
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 19014,
+    "forks": 3230,
+    "stars_today": 7756
+   },
+   {
+    "repo": "twobirdsfly/Hentai-Park",
+    "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+    "lang": "TypeScript",
+    "stars": 19203,
+    "forks": 1967,
+    "stars_today": 12710
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 42094,
+    "forks": 2774,
+    "stars_today": 6499
+   },
+   {
+    "repo": "langbot-app/LangBot",
+    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+    "lang": "Python",
+    "stars": 25562,
+    "forks": 2366,
+    "stars_today": 5035
+   },
+   {
+    "repo": "magnitudedev/magnitude",
+    "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+    "lang": "Rust",
+    "stars": 21687,
+    "forks": 1783,
+    "stars_today": 6972
+   },
+   {
+    "repo": "koala73/worldmonitor",
+    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+    "lang": "TypeScript",
+    "stars": 95386,
+    "forks": 14613,
+    "stars_today": 3507
+   },
+   {
+    "repo": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 11098,
+    "forks": 1328,
+    "stars_today": 907
+   },
+   {
+    "repo": "MiniMax-AI/minimax-code",
+    "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+    "lang": "TypeScript",
+    "stars": 3755,
+    "forks": 440,
+    "stars_today": 1071
+   },
+   {
+    "repo": "KKKKhazix/khazix-skills",
+    "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+    "lang": "Python",
+    "stars": 24093,
+    "forks": 2503,
+    "stars_today": 1082
+   },
+   {
+    "repo": "shanraisshan/claude-code-best-practice",
+    "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+    "lang": "HTML",
+    "stars": 72342,
+    "forks": 7094,
+    "stars_today": 1319
+   },
+   {
+    "repo": "NousResearch/hermes-agent",
+    "desc": "The agent that grows with you",
+    "lang": "Python",
+    "stars": 273897,
+    "forks": 62525,
+    "stars_today": 4237
+   },
+   {
+    "repo": "jesdga95/basalt",
+    "desc": "Local inference engine optimized for NVIDIA Blackwell",
+    "lang": "C++",
+    "stars": 7975,
+    "forks": 1275,
+    "stars_today": 2714
+   },
+   {
+    "repo": "hindsightai/hindsight",
+    "desc": "Hindsight: Agent Memory That Learns",
+    "lang": "Python",
+    "stars": 74494,
+    "forks": 9219,
+    "stars_today": 7890
+   },
+   {
+    "repo": "forcedotcom/sf-skills",
+    "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+    "lang": "Python",
+    "stars": 1751,
+    "forks": 474,
+    "stars_today": 483
+   },
+   {
+    "repo": "DietrichGebert/ponytail",
+    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+    "lang": "JavaScript",
+    "stars": 215319,
+    "forks": 12624,
+    "stars_today": 7014
+   }
+  ],
+  "monthly": [
+   {
+    "repo": "BaaRai/ARTEX",
+    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+    "lang": "Go",
+    "stars": 44963,
+    "forks": 16160,
+    "stars_today": 39545
+   },
+   {
+    "repo": "elementalsouls/Claude-BugHunter",
+    "desc": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+    "lang": "Python",
+    "stars": 39187,
+    "forks": 3625,
+    "stars_today": 32234
+   },
+   {
+    "repo": "mvanhorn/last30days-skill",
+    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+    "lang": "Python",
+    "stars": 85344,
+    "forks": 7719,
+    "stars_today": 17534
+   },
+   {
+    "repo": "HKUDS/CLI-Anything",
+    "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+    "lang": "Python",
+    "stars": 74368,
+    "forks": 6824,
+    "stars_today": 15566
+   },
+   {
+    "repo": "google-labs-code/stitch-skills",
+    "desc": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "lang": "TypeScript",
+    "stars": 18339,
+    "forks": 1803,
+    "stars_today": 8828
+   },
+   {
+    "repo": "pingdotgg/t3code",
+    "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+    "lang": "TypeScript",
+    "stars": 103857,
+    "forks": 17419,
+    "stars_today": 41063
+   },
+   {
+    "repo": "cursor/plugins",
+    "desc": "Cursor plugin specification and official plugins",
+    "lang": "TypeScript",
+    "stars": 25936,
+    "forks": 2950,
+    "stars_today": 9125
+   },
+   {
+    "repo": "p-e-w/heretic",
+    "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "lang": "Python",
+    "stars": 47500,
+    "forks": 10054,
+    "stars_today": 6845
+   },
+   {
+    "repo": "stablyai/orca",
+    "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "lang": "TypeScript",
+    "stars": 191653,
+    "forks": 12369,
+    "stars_today": 62548
+   },
+   {
+    "repo": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 11098,
+    "forks": 1328,
+    "stars_today": 1737
+   },
+   {
+    "repo": "anthropics/skills",
+    "desc": "Public repository for Agent Skills",
+    "lang": "Python",
+    "stars": 209035,
+    "forks": 24471,
+    "stars_today": 13539
+   },
+   {
+    "repo": "jingyaogong/minimind",
+    "desc": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "lang": "Python",
+    "stars": 77332,
+    "forks": 10058,
+    "stars_today": 12011
+   },
+   {
+    "repo": "obra/superpowers",
+    "desc": "An agentic skills framework & software development methodology that works.",
+    "lang": "Shell",
+    "stars": 339704,
+    "forks": 30252,
+    "stars_today": 24808
+   },
+   {
+    "repo": "VoltAgent/awesome-design-md",
+    "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "lang": "",
+    "stars": 141958,
+    "forks": 15340,
+    "stars_today": 14076
+   },
+   {
+    "repo": "mksglu/context-mode",
+    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+    "lang": "JavaScript",
+    "stars": 42094,
+    "forks": 2774,
+    "stars_today": 7719
+   },
+   {
+    "repo": "LadybirdBrowser/ladybird",
+    "desc": "Truly independent web browser",
+    "lang": "Rust",
+    "stars": 72077,
+    "forks": 3486,
+    "stars_today": 5135
+   },
+   {
+    "repo": "kajisho5/ffmpeg-skill",
+    "desc": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "lang": "Python",
+    "stars": 17433,
+    "forks": 1328,
+    "stars_today": 11066
+   }
+  ],
+  "python": [
+   {
+    "repo": "google-gemini/gemini-skills",
+    "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+    "lang": "Python",
+    "stars": 5874,
+    "forks": 637,
+    "stars_today": 242
+   },
+   {
+    "repo": "commaai/openpilot",
+    "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+    "lang": "Python",
+    "stars": 65214,
+    "forks": 11570,
+    "stars_today": 264
+   },
+   {
+    "repo": "BitterSecurity/Decepticon",
+    "desc": "Autonomous Hacking Agent for Red Team",
+    "lang": "Python",
+    "stars": 19014,
+    "forks": 3230,
+    "stars_today": 1432
+   },
+   {
+    "repo": "vllm-project/vllm-ascend",
+    "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+    "lang": "Python",
+    "stars": 3449,
+    "forks": 3066,
+    "stars_today": 157
+   },
+   {
+    "repo": "anthropics/knowledge-work-plugins",
+    "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+    "lang": "Python",
+    "stars": 38375,
+    "forks": 4333,
+    "stars_today": 84
+   },
+   {
+    "repo": "MemPalace/mempalace",
+    "desc": "The best-benchmarked open-source AI memory system. And it's free.",
+    "lang": "Python",
+    "stars": 60983,
+    "forks": 7692,
+    "stars_today": 18
+   },
+   {
+    "repo": "Wan-Video/Wan2.1",
+    "desc": "Wan: Open and Advanced Large-Scale Video Generative Models",
+    "lang": "Python",
+    "stars": 17720,
+    "forks": 4292,
+    "stars_today": 50
+   },
+   {
+    "repo": "jamwithai/production-agentic-rag-course",
+    "desc": "",
+    "lang": "Python",
+    "stars": 11140,
+    "forks": 2376,
+    "stars_today": 442
+   },
+   {
+    "repo": "apache/superset",
+    "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
+    "lang": "Python",
+    "stars": 76004,
+    "forks": 18715,
+    "stars_today": 32
+   }
+  ],
+  "javascript": [
+   {
+    "repo": "openai/plugins",
+    "desc": "OpenAI Plugins",
+    "lang": "JavaScript",
+    "stars": 11098,
+    "forks": 1328,
+    "stars_today": 1238
+   },
+   {
+    "repo": "openai/community-plugins",
+    "desc": "",
+    "lang": "JavaScript",
+    "stars": 67,
+    "forks": 37,
+    "stars_today": 13
+   },
+   {
+    "repo": "addyosmani/agent-skills",
+    "desc": "Production-grade engineering skills for AI coding agents.",
+    "lang": "JavaScript",
+    "stars": 125472,
+    "forks": 13078,
+    "stars_today": 229
+   },
+   {
+    "repo": "poteto/hiring-without-whiteboards",
+    "desc": "⭐️ Companies that don't have a broken hiring process",
+    "lang": "JavaScript",
+    "stars": 54361,
+    "forks": 4034,
+    "stars_today": 91
+   },
+   {
+    "repo": "soumatheusgomes/vibe-coding-toolkit",
+    "desc": "A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.",
+    "lang": "JavaScript",
+    "stars": 2684,
+    "forks": 428,
+    "stars_today": 6
+   },
+   {
+    "repo": "gaotianliuyun/gao",
+    "desc": "FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+    "lang": "JavaScript",
+    "stars": 8444,
+    "forks": 2762,
+    "stars_today": 26
+   },
+   {
+    "repo": "jaisurya-dev-art/rigby2d",
+    "desc": "Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs",
+    "lang": "JavaScript",
+    "stars": 606,
+    "forks": 75,
+    "stars_today": 19
+   },
+   {
+    "repo": "PenglongHuang/chinese-novelist-skill",
+    "desc": "🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill",
+    "lang": "JavaScript",
+    "stars": 6484,
+    "forks": 881,
+    "stars_today": 41
+   },
+   {
+    "repo": "maboloshi/github-chinese",
+    "desc": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
+    "lang": "JavaScript",
+    "stars": 41239,
+    "forks": 2251,
+    "stars_today": 182
+   },
+   {
+    "repo": "vercel/next.js",
+    "desc": "The React Framework",
+    "lang": "JavaScript",
+    "stars": 144070,
+    "forks": 32180,
+    "stars_today": 33
+   },
+   {
+    "repo": "FB208/OpenBidKit_Yibiao",
+    "desc": "开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用",
+    "lang": "JavaScript",
+    "stars": 3523,
+    "forks": 914,
+    "stars_today": 14
+   },
+   {
+    "repo": "HiveForensics-AI/knolo-core",
+    "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "lang": "JavaScript",
+    "stars": 225,
+    "forks": 196,
+    "stars_today": 1
+   }
+  ],
+  "typescript": [
+   {
+    "repo": "clash-verge-rev/clash-verge-rev",
+    "desc": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+    "lang": "TypeScript",
+    "stars": 165437,
+    "forks": 11836,
+    "stars_today": 339
+   },
+   {
+    "repo": "mermaid-js/mermaid",
+    "desc": "Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown",
+    "lang": "TypeScript",
+    "stars": 91558,
+    "forks": 9631,
+    "stars_today": 52
+   },
+   {
+    "repo": "yikart/AiToEarn",
+    "desc": "Let's use AI to Earn!",
+    "lang": "TypeScript",
+    "stars": 29866,
+    "forks": 5097,
+    "stars_today": 215
+   },
+   {
+    "repo": "morluto/rea",
+    "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+    "lang": "TypeScript",
+    "stars": 502806,
+    "forks": 120385,
+    "stars_today": 1245
+   },
+   {
+    "repo": "Leonxlnx/cinetic",
+    "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+    "lang": "TypeScript",
+    "stars": 2910,
+    "forks": 209,
+    "stars_today": 670
+   },
+   {
+    "repo": "heygen-com/hyperframes",
+    "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+    "lang": "TypeScript",
+    "stars": 109560,
+    "forks": 10202,
+    "stars_today": 1633
+   },
+   {
+    "repo": "Expensify/App",
+    "desc": "Welcome to New Expensify: a complete re-imagination of financial collaboration, centered around chat. Help us build the next generation of Expensify by sharing feedback and contributing to the code.",
+    "lang": "TypeScript",
+    "stars": 5138,
+    "forks": 4190,
+    "stars_today": 5
+   },
+   {
+    "repo": "CodeWithCJ/SparkyFitness",
+    "desc": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, water, and health — together.",
+    "lang": "TypeScript",
+    "stars": 7416,
+    "forks": 544,
+    "stars_today": 157
+   },
+   {
+    "repo": "sun168567/cc-desk-tunnel",
+    "desc": "在一台服务器上集中运行 Claude Code，让它在你的多台电脑上执行开发和操作，无公网的机器也能连入；会话在桌面、手机和终端之间共用 · Runs Claude Code centrally on a server and lets it work on your computers, including ones without a public IP; sessions are shared across desktop, phone and terminal",
+    "lang": "TypeScript",
+    "stars": 1789,
+    "forks": 299,
+    "stars_today": 32
+   },
+   {
+    "repo": "mastra-ai/mastra",
+    "desc": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+    "lang": "TypeScript",
+    "stars": 30253,
+    "forks": 3229,
+    "stars_today": 23
+   },
+   {
+    "repo": "emilkowalski/sonner",
+    "desc": "An opinionated toast component for React.",
+    "lang": "TypeScript",
+    "stars": 13535,
+    "forks": 516,
+    "stars_today": 24
+   },
+   {
+    "repo": "elder-plinius/T3MP3ST",
+    "desc": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
+    "lang": "TypeScript",
+    "stars": 7379,
+    "forks": 1562,
+    "stars_today": 84
+   },
+   {
+    "repo": "ui-layouts/uilayouts",
+    "desc": "UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to build modern interfaces, faster.",
+    "lang": "TypeScript",
+    "stars": 3954,
+    "forks": 250,
+    "stars_today": 11
+   },
+   {
+    "repo": "cloudflare/cloudflare-os",
+    "desc": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
+    "lang": "TypeScript",
+    "stars": 12082,
+    "forks": 1519,
+    "stars_today": 58
+   },
+   {
+    "repo": "truefoundry/trueforge",
+    "desc": "The open-source agent harness - the runtime layer that turns an LLM into a working agent.",
+    "lang": "TypeScript",
+    "stars": 7231,
+    "forks": 622,
+    "stars_today": 263
+   }
+  ],
+  "rust": [
+   {
+    "repo": "danieldaeschle/rusty-teams",
+    "desc": "A fast, native Microsoft Teams chat client.",
+    "lang": "Rust",
+    "stars": 3016,
+    "forks": 322,
+    "stars_today": 669
+   },
+   {
+    "repo": "degenview/degenview",
+    "desc": "Open-source TradingView alternative with Pine script support",
+    "lang": "Rust",
+    "stars": 465,
+    "forks": 125,
+    "stars_today": 26
+   },
+   {
+    "repo": "t8y2/dbx",
+    "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+    "lang": "Rust",
+    "stars": 33772,
+    "forks": 3041,
+    "stars_today": 226
+   },
+   {
+    "repo": "storytold/pdfcraft",
+    "desc": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+    "lang": "Rust",
+    "stars": 23766,
+    "forks": 8116,
+    "stars_today": 199
+   },
+   {
+    "repo": "ardia-browser/ardia",
+    "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+    "lang": "Rust",
+    "stars": 4610,
+    "forks": 602,
+    "stars_today": 146
+   },
+   {
+    "repo": "Automattic/harper",
+    "desc": "Offline, privacy-first grammar checker. Fast, open-source, Rust-powered",
+    "lang": "Rust",
+    "stars": 18469,
+    "forks": 934,
+    "stars_today": 36
+   },
+   {
+    "repo": "horizon-rust/horizon",
+    "desc": "Minecraft 26.3 rewritten in Rust.",
+    "lang": "Rust",
+    "stars": 15124,
+    "forks": 2529,
+    "stars_today": 644
+   },
+   {
+    "repo": "FortoGraphy/prism-download-manager",
+    "desc": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+    "lang": "Rust",
+    "stars": 5381,
+    "forks": 302,
+    "stars_today": 319
+   },
+   {
+    "repo": "rolldown/rolldown",
+    "desc": "Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.",
+    "lang": "Rust",
+    "stars": 14181,
+    "forks": 1004,
+    "stars_today": 10
+   },
+   {
+    "repo": "rust-unofficial/awesome-rust",
+    "desc": "A curated list of Rust code and resources.",
+    "lang": "Rust",
+    "stars": 61570,
+    "forks": 3963,
+    "stars_today": 47
+   }
+  ],
+  "go": [
+   {
+    "repo": "gofiber/fiber",
+    "desc": "⚡️ Express inspired web framework written in Go",
+    "lang": "Go",
+    "stars": 40931,
+    "forks": 2249,
+    "stars_today": 388
+   },
+   {
+    "repo": "aquasecurity/trivy",
+    "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+    "lang": "Go",
+    "stars": 40770,
+    "forks": 1078,
+    "stars_today": 366
+   },
+   {
+    "repo": "komari-monitor/komari",
+    "desc": "A simple server monitor tool.",
+    "lang": "Go",
+    "stars": 7714,
+    "forks": 860,
+    "stars_today": 41
+   },
+   {
+    "repo": "skyhook-io/radar",
+    "desc": "The missing open-source Kubernetes UI with a built-in MCP server for AI agents. See what's broken, why, and what changed. Issues, Topology, event timeline, Helm, GitOps, live service traffic, and cluster audits - all in one Go binary.",
+    "lang": "Go",
+    "stars": 4479,
+    "forks": 298,
+    "stars_today": 17
+   },
+   {
+    "repo": "vxcontrol/pentagi",
+    "desc": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+    "lang": "Go",
+    "stars": 36431,
+    "forks": 6013,
+    "stars_today": 91
+   },
+   {
+    "repo": "seaweedfs/seaweedfs",
+    "desc": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed to handle billions of files with O(1) disk access and effortless horizontal scaling.",
+    "lang": "Go",
+    "stars": 36637,
+    "forks": 3178,
+    "stars_today": 25
+   },
+   {
+    "repo": "traefik/traefik",
+    "desc": "The Cloud Native Application Proxy",
+    "lang": "Go",
+    "stars": 66002,
+    "forks": 6380,
+    "stars_today": 20
+   },
+   {
+    "repo": "yetone/magpie",
+    "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+    "lang": "Go",
+    "stars": 49873,
+    "forks": 4697,
+    "stars_today": 407
+   },
+   {
+    "repo": "temporalio/temporal",
+    "desc": "Temporal service",
+    "lang": "Go",
+    "stars": 25137,
+    "forks": 2224,
+    "stars_today": 24
+   },
+   {
+    "repo": "go-acme/lego",
+    "desc": "Let's Encrypt/ACME client and library written in Go",
+    "lang": "Go",
+    "stars": 10108,
+    "forks": 1205,
+    "stars_today": 10
+   },
+   {
+    "repo": "dsx-ai-factory/run-ai",
+    "desc": "Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.",
+    "lang": "Go",
+    "stars": 820,
+    "forks": 169,
+    "stars_today": 3
+   },
+   {
+    "repo": "golangci/golangci-lint",
+    "desc": "Fast linters runner for Go",
+    "lang": "Go",
+    "stars": 19604,
+    "forks": 1653,
+    "stars_today": 3
+   },
+   {
+    "repo": "zeromicro/go-zero",
+    "desc": "A cloud-native Go microservices framework with cli tool for productivity.",
+    "lang": "Go",
+    "stars": 33478,
+    "forks": 4338,
+    "stars_today": 5
+   },
+   {
+    "repo": "argoproj/argo-workflows",
+    "desc": "Workflow Engine for Kubernetes",
+    "lang": "Go",
+    "stars": 17164,
+    "forks": 3778,
+    "stars_today": 4
+   },
+   {
+    "repo": "kedacore/keda",
+    "desc": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+    "lang": "Go",
+    "stars": 10783,
+    "forks": 1640,
+    "stars_today": 3
+   },
+   {
+    "repo": "gitleaks/gitleaks",
+    "desc": "Find secrets with Gitleaks 🔑",
+    "lang": "Go",
+    "stars": 31907,
+    "forks": 2486,
+    "stars_today": 49
+   },
+   {
+    "repo": "Christ9038/Ydisks-Xianyu-Helper",
+    "desc": "闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建",
+    "lang": "Go",
+    "stars": 2718,
+    "forks": 710,
+    "stars_today": 18
+   },
+   {
+    "repo": "sundowndev/phoneinfoga",
+    "desc": "Information gathering framework for phone numbers",
+    "lang": "Go",
+    "stars": 18990,
+    "forks": 6580,
+    "stars_today": 50
+   },
+   {
+    "repo": "go-vikunja/vikunja",
+    "desc": "The task manager you actually own.",
+    "lang": "Go",
+    "stars": 6376,
+    "forks": 930,
+    "stars_today": 6
+   },
+   {
+    "repo": "open-telemetry/opentelemetry-collector-contrib",
+    "desc": "Contrib repository for the OpenTelemetry Collector",
+    "lang": "Go",
+    "stars": 5108,
+    "forks": 4242,
+    "stars_today": 4
+   }
+  ],
+  "chinese": [
+   {
+    "repo": "gaotianliuyun/gao",
+    "desc": "FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。",
+    "lang": "JavaScript",
+    "stars": 8444,
+    "forks": 2762,
+    "stars_today": 26
+   },
+   {
+    "repo": "lss233/kirara-ai",
+    "desc": "🤖 可 DIY 的 多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |",
+    "lang": "Python",
+    "stars": 19510,
+    "forks": 1852,
+    "stars_today": 59
+   },
+   {
+    "repo": "521xueweihan/HelloGitHub",
+    "desc": "分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub.",
+    "lang": "Python",
+    "stars": 195943,
+    "forks": 13547,
+    "stars_today": 276
+   },
+   {
+    "repo": "zhayujie/CowAgent",
+    "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
+    "lang": "Python",
+    "stars": 48394,
+    "forks": 10475,
+    "stars_today": 29
+   },
+   {
+    "repo": "hiroi-sora/Umi-OCR",
+    "desc": "OCR software, free and offline. 开源、免费的离线OCR软件。支持截屏/批量导入图片，PDF文档识别，排除水印/页眉页脚，扫描/生成二维码。内置多国语言库。",
+    "lang": "Python",
+    "stars": 49537,
+    "forks": 4841,
+    "stars_today": 37
+   },
+   {
+    "repo": "jeecgboot/JeecgBoot",
+    "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+    "lang": "Java",
+    "stars": 48818,
+    "forks": 16216,
+    "stars_today": 16
+   },
+   {
+    "repo": "ruanyf/weekly",
+    "desc": "科技爱好者周刊，每周五发布",
+    "lang": "",
+    "stars": 110375,
+    "forks": 4620,
+    "stars_today": 101
+   },
+   {
+    "repo": "higress-group/higress",
+    "desc": "🤖 AI Gateway | AI Native API Gateway",
+    "lang": "Go",
+    "stars": 9989,
+    "forks": 1436,
+    "stars_today": 9
+   },
+   {
+    "repo": "Moriafly/SaltPlayerSource",
+    "desc": "A multi-platform local music player in continuous development since 2020, serving over one million users. This repository is used for issue tracking and official Android package releases.",
+    "lang": "",
+    "stars": 7854,
+    "forks": 233,
+    "stars_today": 11
+   },
+   {
+    "repo": "d2l-ai/d2l-zh",
+    "desc": "《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。",
+    "lang": "Python",
+    "stars": 83024,
+    "forks": 12485,
+    "stars_today": 9
+   },
+   {
+    "repo": "immersive-translate/immersive-translate",
+    "desc": "沉浸式双语网页翻译扩展 , 支持输入框翻译， 鼠标悬停翻译， PDF, Epub, 字幕文件, TXT 文件翻译 - Immersive Dual Web Page Translation Extension",
+    "lang": "",
+    "stars": 20036,
+    "forks": 1180,
+    "stars_today": 14
+   },
+   {
+    "repo": "coolsnowwolf/lede",
+    "desc": "Lean's LEDE source",
+    "lang": "C",
+    "stars": 31618,
+    "forks": 18924,
+    "stars_today": 9
+   },
+   {
+    "repo": "YunaiV/ruoyi-vue-pro",
+    "desc": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+    "lang": "Java",
+    "stars": 41044,
+    "forks": 8773,
+    "stars_today": 25
+   },
+   {
+    "repo": "haizlin/fe-interview",
+    "desc": "前端面试每日 3+1，以面试题来驱动学习，提倡每日学习与思考，每天进步一点！每天早上5点纯手工发布面试题（死磕自己，愉悦大家），6000+道前端面试题全面覆盖，HTML/CSS/JavaScript/Vue/React/Nodejs/TypeScript/ECMAScritpt/Webpack/Jquery/小程序/软技能……",
+    "lang": "JavaScript",
+    "stars": 26242,
+    "forks": 3209,
+    "stars_today": 8
+   },
+   {
+    "repo": "Anduin2017/HowToCook",
+    "desc": "Programmer's guide about how to cook at home.",
+    "lang": "",
+    "stars": 104900,
+    "forks": 11244,
+    "stars_today": 45
+   },
+   {
+    "repo": "PaddlePaddle/Paddle-Lite",
+    "desc": "PaddlePaddle High Performance Deep Learning Inference Engine for Mobile and Edge (飞桨高性能深度学习端侧推理引擎）",
+    "lang": "C++",
+    "stars": 7290,
+    "forks": 1617,
+    "stars_today": 0
+   },
+   {
+    "repo": "alibaba/fastjson2",
+    "desc": "🚄 FASTJSON2 is a Java JSON library with excellent performance.",
+    "lang": "Java",
+    "stars": 4442,
+    "forks": 641,
+    "stars_today": 0
+   },
+   {
+    "repo": "digoal/blog",
+    "desc": "AI,Opensource,Database,Business,Finance,Minds. git clone --depth 1 https://github.com/digoal/blog",
+    "lang": "HTML",
+    "stars": 8623,
+    "forks": 1923,
+    "stars_today": 2
+   },
+   {
+    "repo": "halo-dev/halo",
+    "desc": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
+    "lang": "Java",
+    "stars": 40719,
+    "forks": 10305,
+    "stars_today": 16
+   }
+  ]
+ }
+}
